@@ -77,7 +77,8 @@
     margin: 0 0 1.25rem;
   }
   .lede { font-size: clamp(1.15rem, 2.4vw, 1.4rem); line-height: 1.45; max-width: 36rem; margin: 0 0 1.25rem; }
-  .intro { max-width: 38rem; color: var(--ink-soft); margin: 0 0 1.75rem; }
+  .intro { max-width: 38rem; color: var(--ink-soft); margin: 0 0 0.75rem; }
+  .seeking { max-width: 38rem; font-weight: 600; margin: 0 0 1.75rem; }
   .links { display: flex; flex-wrap: wrap; gap: 0.75rem; padding: 0; margin: 0; list-style: none; }
   .links a {
     display: inline-block; padding: 0.6rem 1rem; border: 1.5px solid var(--accent);
@@ -155,21 +156,41 @@
     </nav>
     <h1>Maks Burchard</h1>
     <!-- TODO: add your internship dates, for example "available from February 2027 for 5 months". -->
-    <p class="lede" data-i18n="lede">Applied Data Science and AI student at Breda University of Applied Sciences, looking for an internship in data science or machine learning.</p>
-    <p class="intro" data-i18n="intro">I build models, test them honestly, and report what did not work. Below are five projects, each with my own role and the actual numbers.</p>
+    <p class="lede" data-i18n="lede">Applied Data Science and AI student at Breda University of Applied Sciences.</p>
+    <p class="intro" data-i18n="intro">I build models, test them honestly, and report what did not work and what did.</p>
+    <p class="seeking" data-i18n="seeking">Looking for an internship in data science or machine learning.</p>
     <ul class="links">
       <li><a class="primary" href="mailto:240894@buas.nl" data-i18n="btn_email">Email me</a></li>
       <li><a href="https://www.linkedin.com/in/maks-burchard-86553b281/">LinkedIn</a></li>
       <!-- CV files next to this page: cv.pdf (English), cv-nl.pdf (Dutch), cv-pl.pdf (Polish). A missing translated file falls back to the English CV. -->
       <li><a id="cv-link" href="cv.pdf" data-i18n="btn_cv">Download my CV</a></li>
+      <!-- Motivation letters next to this page: motivation-letter.pdf (English), motivation-letter-nl.pdf, motivation-letter-pl.pdf. The button hides itself until at least the English file exists. -->
+      <li><a id="letter-link" href="motivation-letter.pdf" data-i18n="btn_letter">Download my motivation letter</a></li>
     </ul>
   </div>
 </header>
 
 <main>
+<section aria-labelledby="skills">
+  <div class="wrap">
+    <h2 id="skills" data-i18n="h_skills">Skills</h2>
+    <dl>
+      <dt data-i18n="sk1_t">Modelling</dt>
+      <dd data-i18n="sk1_d">scikit-learn, gradient boosting, neural networks in Keras and TensorFlow, transformer text models, reinforcement learning with PPO</dd>
+      <dt data-i18n="sk2_t">Data</dt>
+      <dd data-i18n="sk2_d">Python, pandas, NumPy, SQL (PostgreSQL), time series, feature engineering</dd>
+      <dt data-i18n="sk3_t">Evaluation and explainability</dt>
+      <dd data-i18n="sk3_d">Nested and leave-one-group-out validation, error analysis, gradient times input, layer-wise relevance propagation</dd>
+      <dt data-i18n="sk4_t">Engineering practice</dt>
+      <dd data-i18n="sk4_d">Git and GitHub, pytest, Docker and MLflow (in team projects), code review and CI</dd>
+    </dl>
+  </div>
+</section>
+
 <section aria-labelledby="projects">
   <div class="wrap">
     <h2 id="projects" data-i18n="h_projects">Projects</h2>
+    <p class="section-note" data-i18n="projects_intro">Below are five projects, each with my own role and the actual numbers.</p>
     <p class="section-note" data-i18n="projects_note">The code sits in private school repositories, so this page shows results and my part in each project. I am happy to walk through the work in an interview.</p>
 
     <!-- To give a project its own page later, add: <p><a href="projects/playsmart.html">Read the full write-up</a></p> inside the left column. -->
@@ -271,22 +292,6 @@
   </div>
 </section>
 
-<section aria-labelledby="skills">
-  <div class="wrap">
-    <h2 id="skills" data-i18n="h_skills">Skills</h2>
-    <dl>
-      <dt data-i18n="sk1_t">Modelling</dt>
-      <dd data-i18n="sk1_d">scikit-learn, gradient boosting, neural networks in Keras and TensorFlow, transformer text models, reinforcement learning with PPO</dd>
-      <dt data-i18n="sk2_t">Data</dt>
-      <dd data-i18n="sk2_d">Python, pandas, NumPy, SQL (PostgreSQL), time series, feature engineering</dd>
-      <dt data-i18n="sk3_t">Evaluation and explainability</dt>
-      <dd data-i18n="sk3_d">Nested and leave-one-group-out validation, error analysis, gradient times input, layer-wise relevance propagation</dd>
-      <dt data-i18n="sk4_t">Engineering practice</dt>
-      <dd data-i18n="sk4_d">Git and GitHub, pytest, Docker and MLflow (in team projects), code review and CI</dd>
-    </dl>
-  </div>
-</section>
-
 <section aria-labelledby="education">
   <div class="wrap">
     <h2 id="education" data-i18n="h_edu">Education</h2>
@@ -321,11 +326,15 @@
       title: `Maks Burchard, data science en AI`,
       meta_desc: `Maks Burchard, student Applied Data Science and AI aan de Breda University of Applied Sciences, op zoek naar een stage. Vijf projecten met de echte cijfers.`,
       nav_aria: `Taal`,
-      lede: `Student Applied Data Science and AI aan de Breda University of Applied Sciences, op zoek naar een stage in data science of machine learning.`,
-      intro: `Ik bouw modellen, test ze eerlijk en rapporteer wat niet werkte. Hieronder staan vijf projecten, elk met mijn eigen rol en de echte cijfers.`,
+      lede: `Student Applied Data Science and AI aan de Breda University of Applied Sciences.`,
+      intro: `Ik bouw modellen, test ze eerlijk en rapporteer wat niet werkte en wat wel.`,
+      seeking: `Op zoek naar een stage in data science of machine learning.`,
+      projects_intro: `Hieronder staan vijf projecten, elk met mijn eigen rol en de echte cijfers.`,
       btn_email: `Mail me`,
       btn_cv: `Download mijn cv`,
       btn_cv_fb: `Download mijn cv (Engels)`,
+      btn_letter: `Download mijn motivatiebrief`,
+      btn_letter_fb: `Download mijn motivatiebrief (Engels)`,
       h_projects: `Projecten`,
       projects_note: `De code staat in privérepositories van school, dus deze pagina toont resultaten en mijn aandeel in elk project. In een gesprek loop ik het werk graag met je door.`,
 
@@ -411,11 +420,15 @@
       title: `Maks Burchard, data science i AI`,
       meta_desc: `Maks Burchard, student Applied Data Science and AI w Breda University of Applied Sciences, szuka stażu. Pięć projektów z prawdziwymi liczbami.`,
       nav_aria: `Język`,
-      lede: `Student kierunku Applied Data Science and AI w Breda University of Applied Sciences, szukam stażu z zakresu data science lub uczenia maszynowego.`,
-      intro: `Buduję modele, testuję je uczciwie i raportuję to, co nie zadziałało. Poniżej pięć projektów, każdy z opisem mojej roli i prawdziwymi liczbami.`,
+      lede: `Student kierunku Applied Data Science and AI w Breda University of Applied Sciences.`,
+      intro: `Buduję modele, testuję je uczciwie i raportuję, co nie zadziałało, a co zadziałało.`,
+      seeking: `Szukam stażu z zakresu data science lub uczenia maszynowego.`,
+      projects_intro: `Poniżej pięć projektów, każdy z opisem mojej roli i prawdziwymi liczbami.`,
       btn_email: `Napisz do mnie`,
       btn_cv: `Pobierz moje CV`,
       btn_cv_fb: `Pobierz moje CV (po angielsku)`,
+      btn_letter: `Pobierz mój list motywacyjny`,
+      btn_letter_fb: `Pobierz mój list motywacyjny (po angielsku)`,
       h_projects: `Projekty`,
       projects_note: `Kod znajduje się w prywatnych repozytoriach szkolnych, więc ta strona pokazuje wyniki i mój udział w każdym projekcie. Chętnie omówię tę pracę podczas rozmowy.`,
 
@@ -500,16 +513,18 @@
 
   var LANGS = ['en', 'nl', 'pl'];
   var CV = { en: 'cv.pdf', nl: 'cv-nl.pdf', pl: 'cv-pl.pdf' };
+  var LETTER = { en: 'motivation-letter.pdf', nl: 'motivation-letter-nl.pdf', pl: 'motivation-letter-pl.pdf' };
 
   var textEls = document.querySelectorAll('[data-i18n]');
   var ariaEls = document.querySelectorAll('[data-i18n-aria]');
   var valEls = document.querySelectorAll('.val');
   var buttons = document.querySelectorAll('.lang button');
   var cvLink = document.getElementById('cv-link');
+  var letterLink = document.getElementById('letter-link');
   var metaDesc = document.querySelector('meta[name="description"]');
 
   /* English is read from the page itself, so it can never drift from the HTML. */
-  var EN = { title: document.title, meta_desc: metaDesc ? metaDesc.getAttribute('content') : '', btn_cv_fb: cvLink.innerHTML };
+  var EN = { title: document.title, meta_desc: metaDesc ? metaDesc.getAttribute('content') : '', btn_cv_fb: cvLink.innerHTML, btn_letter_fb: letterLink.innerHTML };
   for (var i = 0; i < textEls.length; i++) EN[textEls[i].getAttribute('data-i18n')] = textEls[i].innerHTML;
   for (var j = 0; j < ariaEls.length; j++) EN[ariaEls[j].getAttribute('data-i18n-aria')] = ariaEls[j].getAttribute('aria-label');
   for (var k = 0; k < valEls.length; k++) valEls[k].setAttribute('data-orig', valEls[k].textContent);
@@ -520,20 +535,34 @@
     return (d && d[key] !== undefined) ? d[key] : EN[key];
   }
 
-  var cvToken = 0;
-  function setCv(lang) {
-    var mine = ++cvToken;
-    var label = t(lang, 'btn_cv');
-    cvLink.innerHTML = label;
-    cvLink.setAttribute('href', CV[lang]);
-    if (lang === 'en' || !window.fetch || window.location.protocol === 'file:') return;
-    /* If the translated CV is not on the server, link the English one instead. */
-    fetch(CV[lang], { method: 'HEAD' }).then(function (r) {
-      if (mine !== cvToken || r.ok) return;
-      cvLink.innerHTML = t(lang, 'btn_cv_fb');
-      cvLink.setAttribute('href', CV.en);
-    }).catch(function () { /* offline or opened from disk: keep the translated link */ });
+  /* Download buttons (CV and motivation letter): link the file for the chosen language.
+     If it is not on the server, link the English file instead. If that is missing too,
+     the letter button hides itself, so nobody lands on a dead link. */
+  var DOCS = [
+    { el: cvLink, key: 'btn_cv', files: CV, hide: false, token: 0 },
+    { el: letterLink, key: 'btn_letter', files: LETTER, hide: true, token: 0 }
+  ];
+  function exists(url) {
+    return fetch(url, { method: 'HEAD' }).then(function (r) { return r.ok; }).catch(function () { return true; });
   }
+  function setDoc(d, lang) {
+    var mine = ++d.token;
+    var item = d.el.parentNode;
+    item.style.display = '';
+    d.el.innerHTML = t(lang, d.key);
+    d.el.setAttribute('href', d.files[lang]);
+    if (!window.fetch || window.location.protocol === 'file:') return;
+    exists(d.files[lang]).then(function (ok) {
+      if (mine !== d.token || ok) return;
+      if (lang === 'en') { if (d.hide) item.style.display = 'none'; return; }
+      return exists(d.files.en).then(function (okEn) {
+        if (mine !== d.token) return;
+        if (okEn) { d.el.innerHTML = t(lang, d.key + '_fb'); d.el.setAttribute('href', d.files.en); }
+        else if (d.hide) { item.style.display = 'none'; }
+      });
+    });
+  }
+  function setDocs(lang) { for (var q = 0; q < DOCS.length; q++) setDoc(DOCS[q], lang); }
 
   function setLang(lang, save) {
     if (LANGS.indexOf(lang) < 0) lang = 'en';
@@ -542,7 +571,7 @@
     if (metaDesc) metaDesc.setAttribute('content', t(lang, 'meta_desc'));
     for (var a = 0; a < textEls.length; a++) {
       var key = textEls[a].getAttribute('data-i18n');
-      if (key === 'btn_cv') continue; /* handled by setCv */
+      if (key === 'btn_cv' || key === 'btn_letter') continue; /* handled by setDocs */
       textEls[a].innerHTML = t(lang, key);
     }
     for (var b = 0; b < ariaEls.length; b++) {
@@ -555,7 +584,7 @@
     for (var d = 0; d < buttons.length; d++) {
       buttons[d].setAttribute('aria-pressed', buttons[d].getAttribute('data-lang') === lang ? 'true' : 'false');
     }
-    setCv(lang);
+    setDocs(lang);
     if (save) {
       try { localStorage.setItem('lang', lang); } catch (e) {}
       try {
