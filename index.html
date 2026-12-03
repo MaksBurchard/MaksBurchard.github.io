@@ -134,6 +134,10 @@
     dt:first-of-type, dt:first-of-type + dd { border-top: 0; }
   }
 
+  .edu-inst { font-weight: 600; color: var(--ink); }
+  .edu-line { display: block; }
+  .edu-line + .edu-line { margin-top: 0.15rem; }
+
   footer { padding: 2rem 0 3rem; color: var(--ink-soft); font-size: 0.95rem; }
   footer p { margin: 0 0 0.5rem; max-width: 40rem; }
 
@@ -296,14 +300,10 @@
   <div class="wrap">
     <h2 id="education" data-i18n="h_edu">Education</h2>
     <dl>
-      <dt data-i18n="edu1_t">2024 to now</dt>
-      <dd data-i18n="edu1_d">Applied Data Science and AI, Breda University of Applied Sciences. Currently in year 3.</dd>
-      <dt data-i18n="edu2_t">Sep 2023 to Jul 2024</dt>
-      <dd data-i18n="edu2_d">HAVO (senior general secondary education), Christiaan Huygens Lyceum</dd>
-      <dt data-i18n="edu3_t">Sep 2021 to Jul 2023</dt>
-      <dd data-i18n="edu3_d">Atheneum (pre-university education), Christiaan Huygens Lyceum</dd>
-      <dt data-i18n="edu4_t">Sep 2017 to Jul 2021</dt>
-      <dd data-i18n="edu4_d">Gymnasium (pre-university education), Christiaan Huygens Lyceum</dd>
+      <dt data-i18n="edu1_t">2024 &ndash; Present</dt>
+      <dd data-i18n="edu1_d"><span class="edu-inst">Breda University of Applied Sciences</span>, Breda<span class="edu-line">Bachelor of Science in Applied Data Science &amp; Artificial Intelligence</span><span class="edu-line">Currently in year 3, expected 2028</span></dd>
+      <dt data-i18n="edu2_t">2017 &ndash; 2024</dt>
+      <dd data-i18n="edu2_d"><span class="edu-inst">Christiaan Huygens Lyceum</span>, Eindhoven<span class="edu-line">Completed 6 years of pre-university education (VWO: Gymnasium &amp; Atheneum), graduating with a HAVO diploma (senior general secondary education).</span><span class="edu-line">HAVO diploma (cum laude), 2024</span></dd>
     </dl>
   </div>
 </section>
@@ -401,14 +401,10 @@
       sk4_d: `Git en GitHub, pytest, Docker en MLflow (in teamprojecten), code review en CI`,
 
       h_edu: `Opleiding`,
-      edu1_t: `2024 tot nu`,
-      edu1_d: `Applied Data Science and AI, Breda University of Applied Sciences. Momenteel in jaar 3.`,
-      edu2_t: `sep. 2023 tot jul. 2024`,
-      edu2_d: `HAVO, Christiaan Huygens Lyceum`,
-      edu3_t: `sep. 2021 tot jul. 2023`,
-      edu3_d: `Atheneum, Christiaan Huygens Lyceum`,
-      edu4_t: `sep. 2017 tot jul. 2021`,
-      edu4_d: `Gymnasium, Christiaan Huygens Lyceum`,
+      edu1_t: `2024 &ndash; heden`,
+      edu1_d: `<span class="edu-inst">Breda University of Applied Sciences</span>, Breda<span class="edu-line">Bachelor of Science in Applied Data Science &amp; Artificial Intelligence</span><span class="edu-line">Momenteel in jaar 3, verwacht in 2028</span>`,
+      edu2_t: `2017 &ndash; 2024`,
+      edu2_d: `<span class="edu-inst">Christiaan Huygens Lyceum</span>, Eindhoven<span class="edu-line">Zes jaar VWO gevolgd (Gymnasium en Atheneum) en afgerond met een havo-diploma (hoger algemeen voortgezet onderwijs).</span><span class="edu-line">Havo-diploma (cum laude), 2024</span>`,
 
       foot1: `Op zoek naar een stage in data science of machine learning.`,
       foot2: `Je bereikt me het snelst`,
@@ -495,14 +491,10 @@
       sk4_d: `Git i GitHub, pytest, Docker i MLflow (w projektach zespołowych), code review i CI`,
 
       h_edu: `Wykształcenie`,
-      edu1_t: `2024 do teraz`,
-      edu1_d: `Applied Data Science and AI, Breda University of Applied Sciences. Obecnie trzeci rok.`,
-      edu2_t: `wrz 2023 do lip 2024`,
-      edu2_d: `HAVO (holenderska szkoła średnia, poziom ogólny wyższy), Christiaan Huygens Lyceum`,
-      edu3_t: `wrz 2021 do lip 2023`,
-      edu3_d: `Atheneum (holenderska szkoła średnia przygotowująca do studiów uniwersyteckich), Christiaan Huygens Lyceum`,
-      edu4_t: `wrz 2017 do lip 2021`,
-      edu4_d: `Gymnasium (holenderska szkoła średnia przygotowująca do studiów uniwersyteckich), Christiaan Huygens Lyceum`,
+      edu1_t: `2024 &ndash; obecnie`,
+      edu1_d: `<span class="edu-inst">Breda University of Applied Sciences</span>, Breda<span class="edu-line">Bachelor of Science (studia licencjackie) w Applied Data Science &amp; Artificial Intelligence</span><span class="edu-line">Obecnie trzeci rok, planowane ukończenie w 2028</span>`,
+      edu2_t: `2017 &ndash; 2024`,
+      edu2_d: `<span class="edu-inst">Christiaan Huygens Lyceum</span>, Eindhoven<span class="edu-line">Sześć lat nauki w szkole przygotowującej do studiów uniwersyteckich (VWO: Gymnasium i Atheneum), zakończone dyplomem HAVO (holenderska szkoła średnia, poziom ogólny wyższy).</span><span class="edu-line">Dyplom HAVO (cum laude), 2024</span>`,
 
       foot1: `Szukam stażu z zakresu data science lub uczenia maszynowego.`,
       foot2: `Najszybciej skontaktujesz się ze mną`,
